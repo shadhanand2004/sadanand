@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Flying Bird Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app-container">
+    <!-- Game Area -->
+    <div id="game-wrapper">
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+        <div id="ui-screen">
+            <h1 id="game-title">Flying Bird</h1>
+            <div id="score-display"></div>
+            <button id="start-btn">Start Game</button>
+        </div>
+    </div>
+
+    <!-- Settings / Customization Area -->
+    <div id="controls">
+        <h2>Game Settings</h2>
+        
+        <div class="control-group">
+            <label>1. Bird Image</label>
+            <input type="file" id="bird-upload" accept="image/*">
+        </div>
+
+        <div class="control-group">
+            <label>2. Obstacle Image (Poles)</label>
+            <input type="file" id="pipe-upload" accept="image/*">
+        </div>
+
+        <div class="control-group">
+            <label>3. Background Music</label>
+            <input type="file" id="bgm-upload" accept="audio/*">
+        </div>
+
+        <div class="control-group">
+            <label>4. Crash Sound</label>
+            <input type="file" id="crash-upload" accept="audio/*">
+        </div>
+
+        <div class="instructions">
+            <strong>How to play:</strong><br>
+            - Upload images/sounds above to customize the game.<br>
+            - Click "Start Game".<br>
+            - Press <strong>SPACEBAR</strong> or <strong>CLICK</strong> on the game screen to jump.<br>
+            - Avoid the obstacles!
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
